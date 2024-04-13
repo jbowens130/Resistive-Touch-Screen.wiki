@@ -1,0 +1,1 @@
+This project was originally going to be a mini tic-tac toe game. However, I fell short and was only able to eventually get the screen to initialize. 
